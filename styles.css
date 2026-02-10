@@ -1,0 +1,37 @@
+body {
+  background-color: pink;
+}
+
+
+#pad-bank {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+  background-color: mistyrose;
+  border: solid cornflowerblue 5px;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.drum-pad {
+  border: solid hotpink 2px;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px 0;
+  background-color: lightcyan;
+}
+
+#display {
+  border: solid cornflowerblue 2px;
+  background-color: mistyrose;
+  padding: 15px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+@media (min-width: 576px) {
+  #drum-machine {
+    width: 60vw;
+    margin: 0 auto;
+  }
+}
